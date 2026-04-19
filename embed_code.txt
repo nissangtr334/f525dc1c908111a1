@@ -1,0 +1,8 @@
+Video URL:
+https://nissangtr334.github.io/player/?list=https://raw.githubusercontent.com/nissangtr334/f525dc1c908111a1/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nissangtr334.github.io/player/?list=https://raw.githubusercontent.com/nissangtr334/f525dc1c908111a1/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([Deadtoons]): https://user-images.dizzyhost.tech/subtitles/38ed6ef2e04deecd09397ca1d10b1a71.ass
